@@ -16,6 +16,7 @@ class MainActivity : ComponentActivity() {
         setContent {
 
             MindLinkTheme {
+
                 val navHostController = rememberNavController()
                 Navigation(
                     navigationController = navHostController,
