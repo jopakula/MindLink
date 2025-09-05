@@ -14,7 +14,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-
+        //test
             MindLinkTheme {
 
                 val navHostController = rememberNavController()
